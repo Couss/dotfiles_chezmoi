@@ -13,3 +13,5 @@ grumphp.yml
 castor.php
 /tmp_api
 /docker/php/Dockerfile.local
+.claude/
+CLAUDE.md
