@@ -16,3 +16,4 @@ castor.php
 .claude/
 CLAUDE.md
 graphify-out/
+.graphifyignore
